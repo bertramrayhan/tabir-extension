@@ -1,0 +1,141 @@
+body {
+    width: 280px;
+    padding: 16px;
+    margin: 0;
+    background-color: #111b21;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    box-sizing: border-box
+}
+
+input, button {
+  font: inherit;
+}
+
+p {
+    margin: 0;
+}
+
+h1 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #e9edef;
+    margin: 0;
+}
+
+.information {
+    font-size: 12px;
+    font-weight: 400;
+    color: #8696a0;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+main {
+    padding-top: 14px;
+}
+
+.name-input {
+    background-color: #202c33;
+    border: 1px solid #2a3942;
+    border-radius: 9px;
+    padding: 9px 11px;
+    font-size: 13px;
+    color: #e9edef;
+    flex: 1;
+    min-width: 0;
+}
+
+.name-input:focus {
+    outline: none;  
+    border: 1px solid #00a884;
+}
+
+#name-form {
+    display: flex;
+    gap: 8px;
+
+}
+
+.add-button {
+    background-color: #00a884;
+    color: #0b141a;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 9px;
+    border: none;
+    padding: 9px 13px;
+    outline: none;
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background: #008f70;
+}
+
+.add-button:active {
+    background: #007a60;
+}
+
+#target-list {
+    padding-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.target {
+    background-color: #202c33;
+    border-radius: 9px;
+    padding: 9px 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.target-name {
+    font-size: 13px;
+    font-weight: 400;
+    color: #e9edef;
+}
+
+.btn-target-delete {
+    background-color: transparent;
+    color: #8696a0;
+    border: none;
+    transition: color 0.2s;
+    cursor: pointer;
+}
+
+.btn-target-delete:hover {
+    color: #e05252;
+}
+
+.btn-target-delete:active {
+    color: #c0392b;
+}
+
+footer {
+    padding-top: 14px;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #2a3942;
+    padding-top: 11px;
+}
+
+.hint {
+    font-size: 11px;
+    font-weight: 400;
+    color: #8696a0;
+}
+
+.empty-text {
+    font-size: 12px;
+    color: #8696a0;
+}

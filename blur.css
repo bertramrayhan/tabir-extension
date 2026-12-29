@@ -1,0 +1,10 @@
+html.wa-blur-on #pane-side, 
+html.wa-blur-on #main,
+[data-testid="cell-frame-container"].wa-blur-on,
+#main.wa-blur-on {
+    filter: blur(8px);
+}
+
+#pane-side, #main {
+    transition: filter 0.1s;
+}

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabir</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <header>
+        <h1>Tabir</h1>
+        <p class="information">Chat yang diblur saat presentasi</p>
+    </header>
+    <main>
+        <form id="name-form">
+            <input type="text" placeholder="Nama kontak persis di WhatsApp" class="name-input">
+            <button class="add-button">Tambah</button>
+        </form>
+
+        <div id="target-list">
+            <p class="empty-text">Belum ada chat yang diblur</p>
+        </div>
+    </main>
+
+    <footer>
+        <hr class="divider">
+        <p class="hint">Alt+Shift+B untuk blur semua chat</p>
+    </footer>
+    
+    <template id="target-template">
+        <div class="target">
+            <p class="target-name">Adit Jember</p>
+            <button class="btn-target-delete">X</button>
+        </div>
+    </template>
+
+    <script src="popup.js"></script>
+</body>
+</html>
